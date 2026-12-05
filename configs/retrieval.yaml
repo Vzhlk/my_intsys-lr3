@@ -1,0 +1,9 @@
+# Четыре варианта поиска ЛР3 (п. 2 и 3.2 методички). Плотный поиск — индекс ЛР2 (configs/index.yaml).
+depth: 20                 # столько документов сохраняется в каждом списке
+bm25: {k1: 1.2, b: 0.75}  # IDF в варианте Lucene
+rrf: {depth: 20, c: 60, top: 20}
+reranker:
+  model: cross-encoder/ms-marco-MiniLM-L6-v2
+  revision: 233902d25c440f23af6f7d6e94d2946bac0bee0a
+  max_length: 512         # обрезается только второй текст (документ)
+generation_k: 3           # модель получает первые три документа списка

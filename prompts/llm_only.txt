@@ -1,0 +1,13 @@
+Decide whether the scientific claim below is true or false.
+
+Labels:
+- SUPPORT: there is evidence that the claim is true.
+- CONTRADICT: there is evidence that the claim is false.
+- NOINFO: there is not enough evidence to decide.
+
+Use your own knowledge. If you cannot decide, answer NOINFO.
+
+Answer with one JSON object: {"label": ..., "doc_id": ..., "sentences": [...]}.
+No documents are given, so set "doc_id" to null and "sentences" to [].
+
+Claim: {claim}

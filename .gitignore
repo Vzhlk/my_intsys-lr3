@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+runs/
+runs_debug/
+mlruns/
+mlflow.db
+logs/
+data/raw/
+index/embeddings.npy
+lr3_artifacts.zip

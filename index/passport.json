@@ -1,0 +1,30 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision_in_cache": [
+    "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+  ],
+  "dim": 384,
+  "n_docs": 5183,
+  "max_seq_length": 512,
+  "normalize": true,
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "doc_prefix": "",
+  "doc_text": "title + '\\n' + ' '.join(abstract)",
+  "truncated_docs": 455,
+  "truncated_share": 0.0878,
+  "matrix_file": "index/embeddings.npy",
+  "matrix_dtype": "float32",
+  "matrix_sha256": "5cc678af5098c995cbd2d4294f4c20333c4187e156b48bce144c6d30106f2279",
+  "matrix_file_sha256": "78628946c6b686c762b7821652d36b1de002ad3030c7173775796d4d1e73d8b2",
+  "doc_ids_sha256": "910fa704be1169078067c56977e2444b34c7db4dbe19a12df254d5946fa9fbba",
+  "encode_time_s": 744.9,
+  "device": "cpu",
+  "torch_threads": 4,
+  "self_similarity_query_vs_doc_same_text": 0.9925,
+  "versions": {
+    "sentence_transformers": "6.3.0",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.24.1",
+    "numpy": "2.5.5"
+  }
+}

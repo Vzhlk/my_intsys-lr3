@@ -1,0 +1,7 @@
+# Эксперимент 3: однократная проверка на holdout (210 утверждений): Dense и вариант из selection.json (420 вызовов).
+series: exp3_holdout
+split: holdout
+lists_file: search/lists_holdout.jsonl
+variants: [dense, "@selected"]
+budget_tokens: 2048
+max_tokens: 128

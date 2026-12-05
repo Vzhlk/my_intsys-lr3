@@ -1,0 +1,7 @@
+# Отладка генерации на 5 утверждениях claims_train (не dev и не holdout).
+series: debug_train
+split: train20
+lists_file: runs_debug/search/lists_train20.jsonl
+variants: [rrf, rrf_ce]
+budget_tokens: 2048
+max_tokens: 128

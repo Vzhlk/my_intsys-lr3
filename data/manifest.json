@@ -1,0 +1,43 @@
+{
+  "source": {
+    "url": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+    "archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+    "archive_bytes": 3115079,
+    "files_sha256": {
+      "claims_dev.jsonl": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+      "claims_train.jsonl": "f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0",
+      "corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62"
+    }
+  },
+  "counts": {
+    "corpus_docs": 5183,
+    "claims_dev": 300,
+    "claims_dev_by_label": {
+      "NOINFO": 112,
+      "SUPPORT": 124,
+      "CONTRADICT": 64
+    },
+    "claims_train": 809,
+    "excluded": [],
+    "dev": 90,
+    "dev_by_label": {
+      "SUPPORT": 30,
+      "CONTRADICT": 30,
+      "NOINFO": 30
+    },
+    "holdout": 210,
+    "holdout_by_label": {
+      "SUPPORT": 94,
+      "CONTRADICT": 34,
+      "NOINFO": 82
+    }
+  },
+  "split_file": "data/split.json",
+  "split_sha256": "9243f74e86eda1c592a49dd4e7c97dff69648c0710a04ff3c5dac0c7ebfaa418",
+  "labels": [
+    "SUPPORT",
+    "CONTRADICT",
+    "NOINFO"
+  ],
+  "note": "holdout в ЛР2 не используется (итоговая проверка — в ЛР3); claims_train.jsonl — только для отладки форматов и прогрева"
+}

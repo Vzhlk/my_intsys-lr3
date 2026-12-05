@@ -1,0 +1,16 @@
+Decide whether the scientific documents below support or contradict the claim.
+
+Labels:
+- SUPPORT: there is evidence that the claim is true.
+- CONTRADICT: there is evidence that the claim is false.
+- NOINFO: there is not enough evidence to decide.
+
+Use ONLY the documents below. Do not use outside knowledge. If the documents do not contain evidence about the claim, answer NOINFO.
+
+Answer with one JSON object: {"label": ..., "doc_id": ..., "sentences": [...]}.
+For SUPPORT or CONTRADICT, set "doc_id" to the id of the document that contains the evidence and "sentences" to the numbers (in square brackets) of the evidence sentences in that document. For NOINFO, set "doc_id" to null and "sentences" to [].
+
+Claim: {claim}
+
+Documents:
+{documents}

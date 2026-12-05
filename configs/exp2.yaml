@@ -1,0 +1,7 @@
+# Эксперимент 2: генерация на 90 утверждениях dev для RRF и RRF + CE (180 вызовов). Dense k=3 берётся из ЛР2.
+series: exp2_rerank
+split: dev
+lists_file: search/lists_dev.jsonl
+variants: [rrf, rrf_ce]
+budget_tokens: 2048
+max_tokens: 128
