@@ -1,0 +1,88 @@
+{
+  "split": "holdout",
+  "n_claims": 210,
+  "started": "2026-12-06T00:08:26+07:00",
+  "finished": "2026-12-06T00:16:40+07:00",
+  "commit": "379666823504a096114823a520e006cc437cbec8",
+  "dirty": "",
+  "config_sha256": "ef286e82112d21d0e7d4436d667a9f9fee63b6f50627df0abc6ecd504f7362e3",
+  "config": {
+    "depth": 20,
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "rrf": {
+      "depth": 20,
+      "c": 60,
+      "top": 20
+    },
+    "reranker": {
+      "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "max_length": 512
+    },
+    "generation_k": 3
+  },
+  "selection": "rrf_ce",
+  "split_sha256": "9243f74e86eda1c592a49dd4e7c97dff69648c0710a04ff3c5dac0c7ebfaa418",
+  "dense_passport": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision_in_cache": [
+      "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    ],
+    "dim": 384,
+    "n_docs": 5183,
+    "max_seq_length": 512,
+    "normalize": true,
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "doc_prefix": "",
+    "doc_text": "title + '\\n' + ' '.join(abstract)",
+    "truncated_docs": 455,
+    "truncated_share": 0.0878,
+    "matrix_file": "index/embeddings.npy",
+    "matrix_dtype": "float32",
+    "matrix_sha256": "5cc678af5098c995cbd2d4294f4c20333c4187e156b48bce144c6d30106f2279",
+    "matrix_file_sha256": "78628946c6b686c762b7821652d36b1de002ad3030c7173775796d4d1e73d8b2",
+    "doc_ids_sha256": "910fa704be1169078067c56977e2444b34c7db4dbe19a12df254d5946fa9fbba",
+    "encode_time_s": 744.9,
+    "device": "cpu",
+    "torch_threads": 4,
+    "self_similarity_query_vs_doc_same_text": 0.9925,
+    "versions": {
+      "sentence_transformers": "6.3.0",
+      "torch": "2.15.0+cpu",
+      "transformers": "5.24.1",
+      "numpy": "2.5.5"
+    }
+  },
+  "bm25_passport": {
+    "n_docs": 5183,
+    "vocabulary": 35734,
+    "avgdl_tokens": 225.22130040517075,
+    "k1": 1.2,
+    "b": 0.75,
+    "idf": "lucene: ln(1 + (N - n + 0.5)/(n + 0.5))",
+    "tokenizer": "re.findall(r'[a-z0-9]+', text.lower())",
+    "doc_text": "title + '\\n' + ' '.join(abstract)",
+    "build_time_s": 0.9874888000049395
+  },
+  "reranker_pairs": 4200,
+  "reranker_pairs_truncated": 642,
+  "search_wall_time_s": 471.5386670000007,
+  "torch_threads": 4,
+  "versions": {
+    "python": "3.12.10",
+    "openai": "3.60.0",
+    "httpx": "0.29.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "mlflow": "3.18.0",
+    "pyyaml": "6.0.4",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.24.1",
+    "torch": "2.15.0+cpu"
+  },
+  "lists_sha256": "b6ce76cc67b8b94bf8805d456838c5a65b4b862538644823dd3921958ca9e75f"
+}
