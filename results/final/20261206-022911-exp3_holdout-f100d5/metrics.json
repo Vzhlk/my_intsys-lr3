@@ -1,0 +1,91 @@
+{
+  "dense": {
+    "n": 210,
+    "n_correct": 148,
+    "accuracy": 0.7047619047619048,
+    "recall_by_class": {
+      "SUPPORT": 0.7659574468085106,
+      "CONTRADICT": 0.6470588235294118,
+      "NOINFO": 0.6585365853658537
+    },
+    "n_by_class": {
+      "SUPPORT": 94,
+      "CONTRADICT": 34,
+      "NOINFO": 82
+    },
+    "pred_counts": {
+      "SUPPORT": 92,
+      "CONTRADICT": 48,
+      "NOINFO": 68,
+      "None": 2
+    },
+    "parse_status": {
+      "doc_not_passed": 2,
+      "ok": 208
+    },
+    "n_unparsed": 2,
+    "n_pos": 128,
+    "n_citation_correct": 72,
+    "citation_correct": 0.5625,
+    "n_rationale_passed": 115,
+    "rationale_passed": 0.8984375,
+    "gen_time_s": {
+      "median": 45.21797550000156,
+      "min": 18.211151699997572,
+      "max": 99.39028059999691,
+      "sum": 10347.890481600032
+    },
+    "prompt_tokens": {
+      "median": 1296.0,
+      "max": 2045
+    },
+    "server_prompt_mismatch": 0
+  },
+  "rrf_ce": {
+    "n": 210,
+    "n_correct": 144,
+    "accuracy": 0.6857142857142857,
+    "recall_by_class": {
+      "SUPPORT": 0.7978723404255319,
+      "CONTRADICT": 0.6764705882352942,
+      "NOINFO": 0.5609756097560976
+    },
+    "n_by_class": {
+      "SUPPORT": 94,
+      "CONTRADICT": 34,
+      "NOINFO": 82
+    },
+    "pred_counts": {
+      "SUPPORT": 95,
+      "CONTRADICT": 54,
+      "NOINFO": 57,
+      "None": 4
+    },
+    "parse_status": {
+      "doc_not_passed": 4,
+      "ok": 206
+    },
+    "n_unparsed": 4,
+    "n_pos": 128,
+    "n_citation_correct": 78,
+    "citation_correct": 0.609375,
+    "n_rationale_passed": 122,
+    "rationale_passed": 0.953125,
+    "gen_time_s": {
+      "median": 38.06135634999919,
+      "min": 4.708938300000227,
+      "max": 83.0455581999995,
+      "sum": 7825.988282799972
+    },
+    "prompt_tokens": {
+      "median": 1359.0,
+      "max": 2037
+    },
+    "server_prompt_mismatch": 0
+  },
+  "_series": {
+    "planned": 420,
+    "recorded": 420,
+    "wall_time_s_this_session": 18739.0907534
+  }
+}

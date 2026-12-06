@@ -1,0 +1,1044 @@
+[
+  {
+    "group": "only_bm25",
+    "claim_id": 1274,
+    "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+    "gold": "SUPPORT",
+    "docs": [
+      {
+        "doc": "4406819",
+        "title": "PAAR-repeat proteins sharpen and diversify the Type VI secretion system spike",
+        "gold_sentences": [
+          [
+            4,
+            5
+          ],
+          [
+            7
+          ]
+        ],
+        "evidence": {
+          "4": "Here we report that proteins from the PAAR (proline-alanine-alanine-arginine) repeat superfamily form a sharp conical extension on the VgrG spike, which is further involved in attaching effector domains to the spike.",
+          "5": "The crystal structures of two PAAR-repeat proteins bound to VgrG-like partners show that these proteins sharpen the tip of the T6SS spike complex.",
+          "7": "Our results indicate a new model of the T6SS organelle in which the VgrG-PAAR spike complex is decorated with multiple effectors that are delivered simultaneously into target cells in a single contraction-driven translocation event."
+        },
+        "ranks": {
+          "dense": 4,
+          "bm25": 2,
+          "rrf": 3,
+          "rrf_ce": 1
+        },
+        "fusion": {
+          "doc_id": "4406819",
+          "rank": 3,
+          "score": 0.031754032258064516,
+          "source_ranks": {
+            "dense": 4,
+            "bm25": 2
+          },
+          "contrib": {
+            "dense": 0.015625,
+            "bm25": 0.016129032258064516
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "rrf_ce": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "NOINFO",
+        "doc_id": null,
+        "sentences": []
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "4406819",
+        "sentences": [
+          5
+        ]
+      },
+      "rrf_ce": {
+        "label": "SUPPORT",
+        "doc_id": "4406819",
+        "sentences": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "group": "only_bm25",
+    "claim_id": 845,
+    "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+    "gold": "SUPPORT",
+    "docs": [
+      {
+        "doc": "17741440",
+        "title": "Netting neutrophils in autoimmune small-vessel vasculitis",
+        "gold_sentences": [
+          [
+            1
+          ]
+        ],
+        "evidence": {
+          "1": "Here we show that chromatin fibers, so-called neutrophil extracellular traps (NETs), are released by ANCA-stimulated neutrophils and contain the targeted autoantigens proteinase-3 (PR3) and myeloperoxidase (MPO)."
+        },
+        "ranks": {
+          "dense": 5,
+          "bm25": 1,
+          "rrf": 3,
+          "rrf_ce": 1
+        },
+        "fusion": {
+          "doc_id": "17741440",
+          "rank": 3,
+          "score": 0.03177805800756621,
+          "source_ranks": {
+            "dense": 5,
+            "bm25": 1
+          },
+          "contrib": {
+            "dense": 0.015384615384615385,
+            "bm25": 0.01639344262295082
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [
+            0,
+            1,
+            2
+          ],
+          "rrf_ce": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "SUPPORT",
+        "doc_id": "9878167",
+        "sentences": [
+          2
+        ]
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "17741440",
+        "sentences": [
+          1
+        ]
+      },
+      "rrf_ce": {
+        "label": "SUPPORT",
+        "doc_id": "17741440",
+        "sentences": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "group": "only_bm25",
+    "claim_id": 70,
+    "claim": "Activation of PPM1D suppresses p53 function.",
+    "gold": "SUPPORT",
+    "docs": [
+      {
+        "doc": "5956380",
+        "title": "Exome sequencing identifies somatic gain-of-function PPM1D mutations in brainstem gliomas",
+        "gold_sentences": [
+          [
+            5,
+            6
+          ]
+        ],
+        "evidence": {
+          "5": "PPM1D mutations were mutually exclusive with TP53 mutations in BSG and attenuated p53 activation in vitro.",
+          "6": "PPM1D mutations were truncating alterations in exon 6 that enhanced the ability of PPM1D to suppress the activation of the DNA damage response checkpoint protein CHK2."
+        },
+        "ranks": {
+          "dense": 6,
+          "bm25": 1,
+          "rrf": 1,
+          "rrf_ce": 17
+        },
+        "fusion": {
+          "doc_id": "5956380",
+          "rank": 1,
+          "score": 0.031544957774465976,
+          "source_ranks": {
+            "dense": 6,
+            "bm25": 1
+          },
+          "contrib": {
+            "dense": 0.015151515151515152,
+            "bm25": 0.01639344262295082
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "rrf_ce": []
+        }
+      },
+      {
+        "doc": "4414547",
+        "title": "Mosaic PPM1D mutations are associated with predisposition to breast and ovarian cancer",
+        "gold_sentences": [
+          [
+            5
+          ]
+        ],
+        "evidence": {
+          "5": "Functional studies demonstrate that the mutations result in enhanced suppression of p53 in response to ionizing radiation exposure, suggesting that the mutant alleles encode hyperactive PPM1D isoforms."
+        },
+        "ranks": {
+          "dense": 7,
+          "bm25": 2,
+          "rrf": 2,
+          "rrf_ce": 20
+        },
+        "fusion": {
+          "doc_id": "4414547",
+          "rank": 2,
+          "score": 0.031054405392392875,
+          "source_ranks": {
+            "dense": 7,
+            "bm25": 2
+          },
+          "contrib": {
+            "dense": 0.014925373134328358,
+            "bm25": 0.016129032258064516
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rrf_ce": []
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "NOINFO",
+        "doc_id": null,
+        "sentences": []
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "4414547",
+        "sentences": [
+          5,
+          6
+        ]
+      },
+      "rrf_ce": {
+        "label": "NOINFO",
+        "doc_id": null,
+        "sentences": []
+      }
+    }
+  },
+  {
+    "group": "only_dense",
+    "claim_id": 756,
+    "claim": "Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.",
+    "gold": "SUPPORT",
+    "docs": [
+      {
+        "doc": "2831620",
+        "title": "Protein Lysine Acetylated/Deacetylated Enzymes and the Metabolism-Related Diseases",
+        "gold_sentences": [
+          [
+            0
+          ]
+        ],
+        "evidence": {
+          "0": "Lysine acetylation is a reversible posttranslational modifcation, an epigenetic phenomenon, referred to as transfer of an acetyl group from acetyl CoA to lysine e- amino group of targeted protein, which is modulated by acetyltransferases (histone/ lysine (K) acetyltransferases, HATs/KATs) and deacetylases (histone/lysine (K) deacetylases, HDACs/KDACs)."
+        },
+        "ranks": {
+          "dense": 3,
+          "bm25": 10,
+          "rrf": 4,
+          "rrf_ce": 4
+        },
+        "fusion": {
+          "doc_id": "2831620",
+          "rank": 4,
+          "score": 0.030158730158730156,
+          "source_ranks": {
+            "dense": 3,
+            "bm25": 10
+          },
+          "contrib": {
+            "dense": 0.015873015873015872,
+            "bm25": 0.014285714285714285
+          }
+        },
+        "passed": {
+          "dense": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "rrf": [],
+          "rrf_ce": []
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "SUPPORT",
+        "doc_id": "27134527",
+        "sentences": [
+          0,
+          1,
+          4
+        ]
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "17919731",
+        "sentences": [
+          2
+        ]
+      },
+      "rrf_ce": {
+        "label": "SUPPORT",
+        "doc_id": "27134527",
+        "sentences": [
+          0,
+          1,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "group": "only_dense",
+    "claim_id": 183,
+    "claim": "Bone marrow cells contribute to adult macrophage compartments.",
+    "gold": "CONTRADICT",
+    "docs": [
+      {
+        "doc": "12827098",
+        "title": "Tissue-resident macrophages self-maintain locally throughout adult life with minimal contribution from circulating monocytes.",
+        "gold_sentences": [
+          [
+            3
+          ]
+        ],
+        "evidence": {
+          "3": "We also found that after bone marrow transplantation, host macrophages retained the capacity to expand when the development of donor macrophages was compromised."
+        },
+        "ranks": {
+          "dense": 2,
+          "bm25": 9,
+          "rrf": 5,
+          "rrf_ce": 1
+        },
+        "fusion": {
+          "doc_id": "12827098",
+          "rank": 5,
+          "score": 0.030621785881252923,
+          "source_ranks": {
+            "dense": 2,
+            "bm25": 9
+          },
+          "contrib": {
+            "dense": 0.016129032258064516,
+            "bm25": 0.014492753623188406
+          }
+        },
+        "passed": {
+          "dense": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rrf": [],
+          "rrf_ce": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "SUPPORT",
+        "doc_id": "188911",
+        "sentences": [
+          0,
+          10
+        ]
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "188911",
+        "sentences": [
+          0,
+          10
+        ]
+      },
+      "rrf_ce": {
+        "label": "CONTRADICT",
+        "doc_id": "7521113",
+        "sentences": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "group": "only_dense",
+    "claim_id": 452,
+    "claim": "Gene expression does not vary appreciably across genetically identical cells.",
+    "gold": "CONTRADICT",
+    "docs": [
+      {
+        "doc": "12804937",
+        "title": "Nature, Nurture, or Chance: Stochastic Gene Expression and Its Consequences",
+        "gold_sentences": [
+          [
+            0
+          ]
+        ],
+        "evidence": {
+          "0": "Gene expression is a fundamentally stochastic process, with randomness in transcription and translation leading to cell-to-cell variations in mRNA and protein levels."
+        },
+        "ranks": {
+          "dense": 1,
+          "bm25": null,
+          "rrf": 2,
+          "rrf_ce": 7
+        },
+        "fusion": {
+          "doc_id": "12804937",
+          "rank": 2,
+          "score": 0.01639344262295082,
+          "source_ranks": {
+            "dense": 1,
+            "bm25": null
+          },
+          "contrib": {
+            "dense": 0.01639344262295082,
+            "bm25": 0.0
+          }
+        },
+        "passed": {
+          "dense": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rrf": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rrf_ce": []
+        }
+      },
+      {
+        "doc": "464511",
+        "title": "Memory and Modularity in Cell-Fate Decision Making",
+        "gold_sentences": [
+          [
+            0
+          ]
+        ],
+        "evidence": {
+          "0": "Genetically identical cells sharing an environment can display markedly different phenotypes."
+        },
+        "ranks": {
+          "dense": null,
+          "bm25": 7,
+          "rrf": 13,
+          "rrf_ce": 2
+        },
+        "fusion": {
+          "doc_id": "464511",
+          "rank": 13,
+          "score": 0.014925373134328358,
+          "source_ranks": {
+            "dense": null,
+            "bm25": 7
+          },
+          "contrib": {
+            "dense": 0.0,
+            "bm25": 0.014925373134328358
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [],
+          "rrf_ce": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "CONTRADICT",
+        "doc_id": "12804937",
+        "sentences": [
+          0
+        ]
+      },
+      "rrf": {
+        "label": "CONTRADICT",
+        "doc_id": "12804937",
+        "sentences": [
+          0
+        ]
+      },
+      "rrf_ce": null
+    }
+  },
+  {
+    "group": "only_dense",
+    "claim_id": 1370,
+    "claim": "Vitamin D deficiency is unrelated to birth weight.",
+    "gold": "CONTRADICT",
+    "docs": [
+      {
+        "doc": "2425364",
+        "title": "Association between maternal serum 25-hydroxyvitamin D level and pregnancy and neonatal outcomes: systematic review and meta-analysis of observational studies.",
+        "gold_sentences": [
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "evidence": {
+          "10": "Pregnant women with low serum 25-OHD levels had an increased risk of bacterial vaginosis and low birthweight infants but not delivery by caesarean section.   \n",
+          "12": "Pregnant women with low 25-OHD levels had an increased risk of bacterial vaginosis and lower birth weight infants, but not delivery by caesarean section."
+        },
+        "ranks": {
+          "dense": 1,
+          "bm25": 5,
+          "rrf": 1,
+          "rrf_ce": 2
+        },
+        "fusion": {
+          "doc_id": "2425364",
+          "rank": 1,
+          "score": 0.03177805800756621,
+          "source_ranks": {
+            "dense": 1,
+            "bm25": 5
+          },
+          "contrib": {
+            "dense": 0.01639344262295082,
+            "bm25": 0.015384615384615385
+          }
+        },
+        "passed": {
+          "dense": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "rrf": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "rrf_ce": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "CONTRADICT",
+        "doc_id": "2425364",
+        "sentences": [
+          10
+        ]
+      },
+      "rrf": {
+        "label": "CONTRADICT",
+        "doc_id": "2425364",
+        "sentences": [
+          10,
+          12
+        ]
+      },
+      "rrf_ce": {
+        "label": "CONTRADICT",
+        "doc_id": "2425364",
+        "sentences": [
+          10,
+          12
+        ]
+      }
+    }
+  },
+  {
+    "group": "changed_answer",
+    "claim_id": 56,
+    "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",
+    "gold": "SUPPORT",
+    "docs": [
+      {
+        "doc": "4709641",
+        "title": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+        "gold_sentences": [
+          [
+            1
+          ]
+        ],
+        "evidence": {
+          "1": "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration."
+        },
+        "ranks": {
+          "dense": 1,
+          "bm25": 1,
+          "rrf": 1,
+          "rrf_ce": 1
+        },
+        "fusion": {
+          "doc_id": "4709641",
+          "rank": 1,
+          "score": 0.03278688524590164,
+          "source_ranks": {
+            "dense": 1,
+            "bm25": 1
+          },
+          "contrib": {
+            "dense": 0.01639344262295082,
+            "bm25": 0.01639344262295082
+          }
+        },
+        "passed": {
+          "dense": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rrf": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rrf_ce": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "CONTRADICT",
+        "doc_id": "4709641",
+        "sentences": [
+          1
+        ]
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "4709641",
+        "sentences": [
+          1
+        ]
+      },
+      "rrf_ce": {
+        "label": "CONTRADICT",
+        "doc_id": "4709641",
+        "sentences": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "group": "changed_answer",
+    "claim_id": 1132,
+    "claim": "TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.",
+    "gold": "SUPPORT",
+    "docs": [
+      {
+        "doc": "33499189",
+        "title": "Full activation of the T cell receptor requires both clustering and conformational changes at CD3.",
+        "gold_sentences": [
+          [
+            3,
+            4
+          ]
+        ],
+        "evidence": {
+          "3": "The conformational change is elicited by cooperative rearrangements of two TCR-CD3 complexes and does not require accompanying changes in the structure of the TCRalphabeta ectodomains.",
+          "4": "This conformational change at CD3 reverts upon ligand dissociation and is required for T cell activation."
+        },
+        "ranks": {
+          "dense": 8,
+          "bm25": 6,
+          "rrf": 5,
+          "rrf_ce": 1
+        },
+        "fusion": {
+          "doc_id": "33499189",
+          "rank": 5,
+          "score": 0.029857397504456328,
+          "source_ranks": {
+            "dense": 8,
+            "bm25": 6
+          },
+          "contrib": {
+            "dense": 0.014705882352941176,
+            "bm25": 0.015151515151515152
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [],
+          "rrf_ce": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "NOINFO",
+        "doc_id": null,
+        "sentences": []
+      },
+      "rrf": {
+        "label": "NOINFO",
+        "doc_id": null,
+        "sentences": []
+      },
+      "rrf_ce": {
+        "label": "SUPPORT",
+        "doc_id": "2714623",
+        "sentences": [
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  },
+  {
+    "group": "changed_answer",
+    "claim_id": 70,
+    "claim": "Activation of PPM1D suppresses p53 function.",
+    "gold": "SUPPORT",
+    "docs": [
+      {
+        "doc": "5956380",
+        "title": "Exome sequencing identifies somatic gain-of-function PPM1D mutations in brainstem gliomas",
+        "gold_sentences": [
+          [
+            5,
+            6
+          ]
+        ],
+        "evidence": {
+          "5": "PPM1D mutations were mutually exclusive with TP53 mutations in BSG and attenuated p53 activation in vitro.",
+          "6": "PPM1D mutations were truncating alterations in exon 6 that enhanced the ability of PPM1D to suppress the activation of the DNA damage response checkpoint protein CHK2."
+        },
+        "ranks": {
+          "dense": 6,
+          "bm25": 1,
+          "rrf": 1,
+          "rrf_ce": 17
+        },
+        "fusion": {
+          "doc_id": "5956380",
+          "rank": 1,
+          "score": 0.031544957774465976,
+          "source_ranks": {
+            "dense": 6,
+            "bm25": 1
+          },
+          "contrib": {
+            "dense": 0.015151515151515152,
+            "bm25": 0.01639344262295082
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "rrf_ce": []
+        }
+      },
+      {
+        "doc": "4414547",
+        "title": "Mosaic PPM1D mutations are associated with predisposition to breast and ovarian cancer",
+        "gold_sentences": [
+          [
+            5
+          ]
+        ],
+        "evidence": {
+          "5": "Functional studies demonstrate that the mutations result in enhanced suppression of p53 in response to ionizing radiation exposure, suggesting that the mutant alleles encode hyperactive PPM1D isoforms."
+        },
+        "ranks": {
+          "dense": 7,
+          "bm25": 2,
+          "rrf": 2,
+          "rrf_ce": 20
+        },
+        "fusion": {
+          "doc_id": "4414547",
+          "rank": 2,
+          "score": 0.031054405392392875,
+          "source_ranks": {
+            "dense": 7,
+            "bm25": 2
+          },
+          "contrib": {
+            "dense": 0.014925373134328358,
+            "bm25": 0.016129032258064516
+          }
+        },
+        "passed": {
+          "dense": [],
+          "rrf": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rrf_ce": []
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "NOINFO",
+        "doc_id": null,
+        "sentences": []
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "4414547",
+        "sentences": [
+          5,
+          6
+        ]
+      },
+      "rrf_ce": {
+        "label": "NOINFO",
+        "doc_id": null,
+        "sentences": []
+      }
+    }
+  },
+  {
+    "group": "changed_answer",
+    "claim_id": 183,
+    "claim": "Bone marrow cells contribute to adult macrophage compartments.",
+    "gold": "CONTRADICT",
+    "docs": [
+      {
+        "doc": "12827098",
+        "title": "Tissue-resident macrophages self-maintain locally throughout adult life with minimal contribution from circulating monocytes.",
+        "gold_sentences": [
+          [
+            3
+          ]
+        ],
+        "evidence": {
+          "3": "We also found that after bone marrow transplantation, host macrophages retained the capacity to expand when the development of donor macrophages was compromised."
+        },
+        "ranks": {
+          "dense": 2,
+          "bm25": 9,
+          "rrf": 5,
+          "rrf_ce": 1
+        },
+        "fusion": {
+          "doc_id": "12827098",
+          "rank": 5,
+          "score": 0.030621785881252923,
+          "source_ranks": {
+            "dense": 2,
+            "bm25": 9
+          },
+          "contrib": {
+            "dense": 0.016129032258064516,
+            "bm25": 0.014492753623188406
+          }
+        },
+        "passed": {
+          "dense": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rrf": [],
+          "rrf_ce": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    ],
+    "answers": {
+      "dense": {
+        "label": "SUPPORT",
+        "doc_id": "188911",
+        "sentences": [
+          0,
+          10
+        ]
+      },
+      "rrf": {
+        "label": "SUPPORT",
+        "doc_id": "188911",
+        "sentences": [
+          0,
+          10
+        ]
+      },
+      "rrf_ce": {
+        "label": "CONTRADICT",
+        "doc_id": "7521113",
+        "sentences": [
+          4
+        ]
+      }
+    }
+  }
+]

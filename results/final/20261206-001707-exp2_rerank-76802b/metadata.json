@@ -1,0 +1,44 @@
+{
+  "run_id": "20261206-001707-exp2_rerank-76802b",
+  "series": "exp2_rerank",
+  "status": "completed",
+  "started": "2026-12-06T00:17:07+07:00",
+  "commit": "923a26ea55f462bb534f3a27490755017dba5f6c",
+  "dirty": "",
+  "debug": false,
+  "versions": {
+    "python": "3.12.10",
+    "openai": "3.60.0",
+    "httpx": "0.29.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "mlflow": "3.18.0",
+    "pyyaml": "6.0.4",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.24.1",
+    "torch": "2.15.0+cpu"
+  },
+  "planned": 180,
+  "endpoint": "http://localhost:8080/v1",
+  "model": "Qwen3-4B-Instruct-2507",
+  "generation": {
+    "temperature": 0,
+    "max_tokens": 128
+  },
+  "budget_tokens": 2048,
+  "variants": [
+    "rrf",
+    "rrf_ce"
+  ],
+  "k": 3,
+  "config_sha256": "ef286e82112d21d0e7d4436d667a9f9fee63b6f50627df0abc6ecd504f7362e3",
+  "split_sha256": "9243f74e86eda1c592a49dd4e7c97dff69648c0710a04ff3c5dac0c7ebfaa418",
+  "lists_file": "search/lists_dev.jsonl",
+  "lists_sha256": "4d1859eb6ad94d0cabf93c5cafc1824680b67ceed203e609543dbf746cf54c01",
+  "prompts_sha256": {
+    "llm_only.txt": "7412f6234d6fd5388ef34fca852bcd309a113829a896c9a46be777825cc428d9",
+    "rag.txt": "a7ccebd89ad5b75fbe03dd47dc2a10c3bb5fb645925bf66dbc81c5b26a1d1127"
+  },
+  "finished": "2026-12-06T02:28:57+07:00"
+}

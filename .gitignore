@@ -9,3 +9,4 @@ logs/
 data/raw/
 index/embeddings.npy
 lr3_artifacts.zip
+report/qa/
